@@ -36,7 +36,7 @@
       "id": "motion_forge",
       "name": "Motion Forge",
       "tagline": "Cloner, loft, linker, tags, takes and After Effects bridge",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Graph Team <graph.support@gmail.com>",
       "license": [
@@ -46,9 +46,9 @@
       "permissions": {
         "files": "Save presets, render output and After Effects scripts"
       },
-      "archive_url": "https://github.com/graphteam-dev/Motion-Forge/releases/download/v1.0.0/Motion_Forge_v1.0.0.zip",
-      "archive_size": 170862,
-      "archive_hash": "sha256:b6e554038ac6b914b1940eaa4eb88b87501b63a5830659fcce7fe9903609d7cc",
+      "archive_url": "https://github.com/graphteam-dev/Motion-Forge/releases/download/v1.0.1/Motion_Forge_v1.0.1.zip",
+      "archive_size": 170893,
+      "archive_hash": "sha256:ad640f45ebc138f04e8096fba587e5b6ffcb26edaf36be78a86a52aab34611ce",
       "website": "https://github.com/graphteam-dev/Motion-Forge"
     },
     {

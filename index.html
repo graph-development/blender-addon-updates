@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph Team add-ons</title>
+<style>
+:root { color-scheme: light dark; --line: light-dark(#d9d9d9, #3a3a3a); }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 680px; padding: 48px 20px 72px; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; background: light-dark(#fff, #161616); color: light-dark(#161616, #eee); }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 1.3rem; margin: 40px 0 8px; }
+h3 { font-size: 1.1rem; margin: 0; }
+small { font-weight: 400; opacity: .7; }
+p { margin: 4px 0; }
+a { color: inherit; }
+code { display: block; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; user-select: all; margin: 8px 0; }
+ul.addons { list-style: none; padding: 0; margin: 0; }
+ul.addons li { padding: 18px 0; border-top: 1px solid var(--line); }
+ul.addons a { margin-right: 16px; display: inline-block; padding: 8px 0; }
+a.drag { font-weight: 600; }
+ol li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<h1>Graph Team add-ons</h1>
+<p>Free Blender add-ons. Add this link to Blender once, and Blender can tell you when there's a new version.</p>
+
+<h2>Get updates in Blender</h2>
+<ol>
+<li>In Blender, open <b>Edit › Preferences › Get Extensions</b>. If Blender asks, allow online access.</li>
+<li>Open <b>Repositories</b> at the top right, click <b>+</b> and choose <b>Add Remote Repository</b>.</li>
+<li>Paste this link, turn on <b>Check for Updates on Startup</b>, and click <b>Create</b>.
+<code>https://graphteam-dev.github.io/addons/index.json</code></li>
+<li>Search for the add-on in <b>Get Extensions</b> and click <b>Install</b>.</li>
+</ol>
+
+<h2>Already installed one from a ZIP?</h2>
+<p>Blender doesn't check ZIP installs for updates, so switch once: save your work, uninstall the ZIP version, then install the add-on from the new link. Don't keep both.</p>
+<p><b>Uninstalling removes the add-on's own saved data.</b> In Smart Tabs, save every tab first, because unsaved tabs and sessions are deleted. In Motion Forge, saved presets are deleted. Your .blend files aren't touched.</p>
+
+<h2>Add-ons</h2>
+<ul class="addons">
+<li><h3>Smart Tabs <small>1.1.0</small></h3><p>Project and scene tabs, tab duplication and cross-file copy.</p><p><a class="drag" href="https://github.com/graphteam-dev/Smart-Tabs/releases/download/v1.1.0/Smart_Tabs_v1.1.0.zip?repository=https%3A%2F%2Fgraphteam-dev.github.io%2Faddons%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graphteam-dev/Smart-Tabs">About this add-on</a></p></li>
+<li><h3>Motion Forge <small>1.0.0</small></h3><p>Cloner, loft, linker, tags, takes and After Effects bridge.</p><p><a class="drag" href="https://github.com/graphteam-dev/Motion-Forge/releases/download/v1.0.0/Motion_Forge_v1.0.0.zip?repository=https%3A%2F%2Fgraphteam-dev.github.io%2Faddons%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graphteam-dev/Motion-Forge">About this add-on</a></p></li>
+<li><h3>Light Data Extractor for Blender <small>1.0.0</small></h3><p>Lights that take their color and brightness from your footage.</p><p><a class="drag" href="https://github.com/graphteam-dev/Light-Data-Extractor/releases/download/v1.0.0/Light-Data-Extractor-for-Blender-1.0.0.zip?repository=https%3A%2F%2Fgraphteam-dev.github.io%2Faddons%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graphteam-dev/Light-Data-Extractor">About this add-on</a></p></li>
+</ul>
+
+<h2>Prefer email?</h2>
+<p>With a GitHub account, open an add-on's page and choose <b>Watch › Custom › Releases</b>. GitHub then tells you about each new version, by email if your GitHub notification settings allow it.</p>
+<p>Questions: graph.support@gmail.com</p>
+</body>
+</html>

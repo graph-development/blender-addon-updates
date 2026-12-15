@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild index.json, the Graph Team add-on list that Blender checks for updates.
+"""Rebuild index.json, the Graph Dev add-on list that Blender checks for updates.
 
 Run this after publishing a new release on GitHub, then commit and push:
     python3 update_index.py <add-on zip> <add-on zip> ...

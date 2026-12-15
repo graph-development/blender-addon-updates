@@ -1,6 +1,6 @@
-# Graph Team add-ons
+# Graph Dev add-ons
 
-The update link for Graph Team's free Blender add-ons. Add it to Blender once, and Blender can tell you when there's a new version:
+The update link for Graph Dev's free Blender add-ons. Add it to Blender once, and Blender can tell you when there's a new version:
 
 ```
 https://graph-development.github.io/blender-addon-updates/index.json

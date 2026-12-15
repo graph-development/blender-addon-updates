@@ -16,8 +16,8 @@ import sys
 import tempfile
 from urllib.parse import quote
 
-OWNER = "graphteam-dev"
-INDEX_URL = "https://graphteam-dev.github.io/addons/index.json"
+OWNER = "graph-development"
+INDEX_URL = "https://graph-development.github.io/blender-addon-updates/index.json"
 BLENDER = os.environ.get("BLENDER", "/Applications/Blender.app/Contents/MacOS/Blender")
 ADDONS = {  # extension id: GitHub repository
     "smart_tabs": "Smart-Tabs",

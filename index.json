@@ -7,7 +7,7 @@
       "id": "smart_tabs",
       "name": "Smart Tabs",
       "tagline": "Project and scene tabs, tab duplication and cross-file copy",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "type": "add-on",
       "maintainer": "Graph Team",
       "license": [
@@ -19,23 +19,43 @@
         "2026 Graph Team"
       ],
       "permissions": {
+        "network": "Check for new versions of this add-on",
         "files": "Store tab sessions, clipboard and unsaved tab buffers",
-        "clipboard": "Copy a tab's file path or the support email address"
+        "clipboard": "Copy a tab's file path"
       },
       "tags": [
-        "User Interface",
-        "3D View",
         "Pipeline"
       ],
-      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.1.0/Smart_Tabs_v1.1.0.zip",
-      "archive_size": 40672,
-      "archive_hash": "sha256:42d4a74b92290e5d675cb88e349b5333874696e9f4c8b15d39eacbc1b482a1c7"
+      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.2.0/Smart_Tabs_v1.2.0.zip",
+      "archive_size": 48756,
+      "archive_hash": "sha256:bcac5a3e94ce67c7d095d8a4466c901f1a57149d737e35c900576e8ba075aa41"
     },
     {
       "schema_version": "1.0.0",
       "id": "motion_forge",
       "name": "Motion Forge",
       "tagline": "Cloner, loft, linker, tags, takes and After Effects bridge",
+      "version": "1.1.0",
+      "type": "add-on",
+      "maintainer": "Graph Team",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://github.com/graph-development/Motion-Forge",
+      "permissions": {
+        "network": "Check for new versions of this add-on",
+        "files": "Save presets, render output and After Effects scripts"
+      },
+      "archive_url": "https://github.com/graph-development/Motion-Forge/releases/download/v1.1.0/Motion_Forge_v1.1.0.zip",
+      "archive_size": 191499,
+      "archive_hash": "sha256:b01c9e67d045735d820146de825303a123d1b96cd31d482b5f8d64c3841771a7"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "light_data_extractor_blender",
+      "name": "Light Data Extractor for Blender",
+      "tagline": "Lights that take their color and brightness from your footage",
       "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Graph Team",
@@ -44,31 +64,12 @@
       ],
       "blender_version_min": "4.2.0",
       "permissions": {
-        "files": "Save presets, render output and After Effects scripts"
-      },
-      "archive_url": "https://github.com/graph-development/Motion-Forge/releases/download/v1.0.1/Motion_Forge_v1.0.1.zip",
-      "archive_size": 170893,
-      "archive_hash": "sha256:ad640f45ebc138f04e8096fba587e5b6ffcb26edaf36be78a86a52aab34611ce",
-      "website": "https://github.com/graph-development/Motion-Forge"
-    },
-    {
-      "schema_version": "1.0.0",
-      "id": "light_data_extractor_blender",
-      "name": "Light Data Extractor for Blender",
-      "tagline": "Lights that take their color and brightness from your footage",
-      "version": "1.0.0",
-      "type": "add-on",
-      "maintainer": "Graph Team",
-      "license": [
-        "SPDX:GPL-2.0-or-later"
-      ],
-      "blender_version_min": "4.2.0",
-      "permissions": {
+        "network": "Check for new versions of this add-on",
         "files": "Read footage and save a color cache next to your blend file"
       },
-      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.0/Light-Data-Extractor-for-Blender-1.0.0.zip",
-      "archive_size": 22831,
-      "archive_hash": "sha256:cac16360983dd5347641f459434c8ec81cd53fbc21dcfa47ee6c8a7cd28ae6d8",
+      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.1/Light-Data-Extractor-for-Blender-1.0.1.zip",
+      "archive_size": 28199,
+      "archive_hash": "sha256:6f5d03e836e21db1b2d022097c994f7ccebaeeacddddd86702397c748baf6e57",
       "website": "https://github.com/graph-development/Light-Data-Extractor"
     }
   ]

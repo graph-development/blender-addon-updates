@@ -5,20 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Graph Dev add-ons</title>
 <style>
-:root { color-scheme: light dark; --line: light-dark(#d9d9d9, #3a3a3a); }
+@font-face { font-family: Exensa; src: url(https://itwasmuhamad.com/fonts/ExensaGrotesk-Regular.woff2) format("woff2"); font-display: swap; }
+:root { color-scheme: light; --line: rgba(0,0,0,.16); }
 * { box-sizing: border-box; }
-body { margin: 0 auto; max-width: 680px; padding: 48px 20px 72px; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; background: light-dark(#fff, #161616); color: light-dark(#161616, #eee); }
-h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 8px; }
-h2 { font-size: 1.3rem; margin: 40px 0 8px; }
-h3 { font-size: 1.1rem; margin: 0; }
-small { font-weight: 400; opacity: .7; }
+body { margin: 0; padding: 48px max(20px, calc(50vw - 360px)) 72px; font: 17px/1.6 Exensa, "Helvetica Neue", Arial, sans-serif; font-kerning: none; color: #0A0A0A; background: radial-gradient(70% 460px at 100% 0, #fff, transparent 70%), radial-gradient(60% 620px at 0 180px, #A9C4CC, transparent 75%), linear-gradient(#CFDEE3, #EFEFEF 700px) #EFEFEF; }
+h1, h2 { font-weight: 400; text-transform: uppercase; }
+h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); line-height: 1.02; margin: 24px 0 16px; }
+h1::after { content: ""; display: inline-block; width: .5em; height: .085em; background: currentColor; margin-left: .1em; }
+h2 { font-size: 1.35rem; margin: 48px 0 10px; padding-top: 22px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.25rem; font-weight: 400; margin: 0; }
+small { font: 13px ui-monospace, Menlo, monospace; margin-left: 6px; color: #4c5558; }
 p { margin: 4px 0; }
 a { color: inherit; }
-code { display: block; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; user-select: all; margin: 8px 0; }
+code { display: block; font: 14px/1.5 ui-monospace, Menlo, monospace; padding: 12px 14px; border: 1px solid rgba(255,255,255,.9); border-radius: 12px; background: rgba(255,255,255,.62); overflow-wrap: anywhere; user-select: all; margin: 8px 0; }
 ul.addons { list-style: none; padding: 0; margin: 0; }
-ul.addons li { padding: 18px 0; border-top: 1px solid var(--line); }
-ul.addons a { margin-right: 16px; display: inline-block; padding: 8px 0; }
-a.drag { font-weight: 600; }
+ul.addons li { padding: 20px 0; border-top: 1px solid var(--line); }
+ul.addons li:first-child { border-top: 0; }
+ul.addons a { margin: 8px 10px 0 0; display: inline-block; padding: 8px 18px; border: 1px solid rgba(0,0,0,.45); border-radius: 99px; text-decoration: none; }
+ul.addons a.drag { background: linear-gradient(#2A3236, #0A0A0A 60%); color: #fff; border-color: #000; }
 ol li { margin: 6px 0; }
 </style>
 </head>
@@ -43,7 +47,7 @@ ol li { margin: 6px 0; }
 <h2>Add-ons</h2>
 <ul class="addons">
 <li><h3>Smart Tabs <small>1.2.0</small></h3><p>Project and scene tabs, tab duplication and cross-file copy.</p><p><a class="drag" href="https://github.com/graph-development/Smart-Tabs/releases/download/v1.2.0/Smart_Tabs_v1.2.0.zip?repository=https%3A%2F%2Fgraph-development.github.io%2Fblender-addon-updates%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graph-development/Smart-Tabs">About this add-on</a></p></li>
-<li><h3>Motion Forge <small>1.1.0</small></h3><p>Cloner, loft, linker, tags, takes and After Effects bridge.</p><p><a class="drag" href="https://github.com/graph-development/Motion-Forge/releases/download/v1.1.0/Motion_Forge_v1.1.0.zip?repository=https%3A%2F%2Fgraph-development.github.io%2Fblender-addon-updates%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graph-development/Motion-Forge">About this add-on</a></p></li>
+<li><h3>Motion Forge <small>1.1.1</small></h3><p>Cloner, loft, linker, tags, takes and After Effects bridge.</p><p><a class="drag" href="https://github.com/graph-development/Motion-Forge/releases/download/v1.1.1/Motion_Forge_v1.1.1.zip?repository=https%3A%2F%2Fgraph-development.github.io%2Fblender-addon-updates%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graph-development/Motion-Forge">About this add-on</a></p></li>
 <li><h3>Light Data Extractor for Blender <small>1.0.1</small></h3><p>Lights that take their color and brightness from your footage.</p><p><a class="drag" href="https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.1/Light-Data-Extractor-for-Blender-1.0.1.zip?repository=https%3A%2F%2Fgraph-development.github.io%2Fblender-addon-updates%2Findex.json&amp;blender_version_min=4.2.0">Drag into Blender</a> <a href="https://github.com/graph-development/Light-Data-Extractor">About this add-on</a></p></li>
 </ul>
 

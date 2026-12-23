@@ -56,7 +56,7 @@
       "id": "light_data_extractor_blender",
       "name": "Light Data Extractor for Blender",
       "tagline": "Lights that take their color and brightness from your footage",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -67,9 +67,9 @@
         "network": "Check for new versions of this add-on",
         "files": "Read footage and save a color cache next to your blend file"
       },
-      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.1/Light-Data-Extractor-for-Blender-1.0.1.zip",
-      "archive_size": 28193,
-      "archive_hash": "sha256:f678833d63893bd073a414595c81d08ebcb4cd1e352096e97d9d180841bad127",
+      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.2/Light-Data-Extractor-for-Blender-1.0.2.zip",
+      "archive_size": 28580,
+      "archive_hash": "sha256:da8039c4c4bef814159e237a282a84657a2bb4cc4eaf4f2f1479f08338508928",
       "website": "https://github.com/graph-development/Light-Data-Extractor"
     }
   ]

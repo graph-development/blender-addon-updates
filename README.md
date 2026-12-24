@@ -8,6 +8,6 @@ https://graph-development.github.io/blender-addon-updates/index.json
 
 **[How to set it up](https://graph-development.github.io/blender-addon-updates/)**
 
-Add-ons: [Smart Tabs](https://github.com/graph-development/Smart-Tabs) · [Motion Forge](https://github.com/graph-development/Motion-Forge) · [Light Data Extractor](https://github.com/graph-development/Light-Data-Extractor)
+Add-ons: [Mograph Gen](https://github.com/graph-development/Mograph-Gen) · [Modeling Gen](https://github.com/graph-development/Modeling-Gen) · [Material Gen](https://github.com/graph-development/Material-Gen) · [Camera Gen](https://github.com/graph-development/Camera-Gen) · [Light Gen](https://github.com/graph-development/Light-Gen) · [Smart Tabs](https://github.com/graph-development/Smart-Tabs) · [Light Data Extractor](https://github.com/graph-development/Light-Data-Extractor)
 
 **[Report a bug / get help](https://github.com/graph-development/blender-addon-updates/issues)**

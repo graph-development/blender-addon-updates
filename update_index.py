@@ -20,8 +20,12 @@ OWNER = "graph-development"
 INDEX_URL = "https://graph-development.github.io/blender-addon-updates/index.json"
 BLENDER = os.environ.get("BLENDER", "/Applications/Blender.app/Contents/MacOS/Blender")
 ADDONS = {  # extension id: GitHub repository
+    "motion_forge": "Mograph-Gen",
+    "cadence": "Modeling-Gen",
+    "materials_gen": "Material-Gen",
+    "lens_gen": "Camera-Gen",
+    "light_gen": "Light-Gen",
     "smart_tabs": "Smart-Tabs",
-    "motion_forge": "Motion-Forge",
     "light_data_extractor_blender": "Light-Data-Extractor",
 }
 HERE = os.path.dirname(os.path.abspath(__file__))

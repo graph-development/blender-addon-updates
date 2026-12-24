@@ -4,10 +4,138 @@
   "data": [
     {
       "schema_version": "1.0.0",
+      "id": "motion_forge",
+      "name": "Mograph Gen by Graph Dev",
+      "tagline": "Clone, animate, loop and send your motion to After Effects",
+      "version": "2.0.0",
+      "type": "add-on",
+      "maintainer": "Graph Dev",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://github.com/graph-development/Mograph-Gen",
+      "permissions": {
+        "network": "Check for new versions of this add-on",
+        "files": "Save presets, render output and After Effects scripts"
+      },
+      "tags": [
+        "Animation",
+        "Modeling",
+        "Object"
+      ],
+      "archive_url": "https://github.com/graph-development/Mograph-Gen/releases/download/v2.0.0/Mograph_Gen_v2.0.0.zip",
+      "archive_size": 207651,
+      "archive_hash": "sha256:4a3753ca8503714b3911eb941533702884a66a3c5921fadbe14fab271ba26aec"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "cadence",
+      "name": "Modeling Gen",
+      "tagline": "Clean cuts, bevels, splines and details in one panel",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Graph Dev",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "network": "Check for new versions of this add-on"
+      },
+      "tags": [
+        "Modeling",
+        "Mesh",
+        "Object"
+      ],
+      "archive_url": "https://github.com/graph-development/Modeling-Gen/releases/download/v1.0.0/Modeling_Gen_v1.0.0.zip",
+      "archive_size": 247790,
+      "archive_hash": "sha256:c0c861b71acf58a711aadb2a11c9c0f173b9b935d7041b2d6d13ffdcfdfad860",
+      "website": "https://github.com/graph-development/Modeling-Gen"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "materials_gen",
+      "name": "Material Gen",
+      "tagline": "Drag and drop materials, with layers, brand colors and baking",
+      "version": "1.2.0",
+      "type": "add-on",
+      "maintainer": "Graph Dev",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "network": "Check for new versions of this add-on",
+        "files": "Save presets, palettes and textures, import or export packs"
+      },
+      "tags": [
+        "Material",
+        "3D View"
+      ],
+      "archive_url": "https://github.com/graph-development/Material-Gen/releases/download/v1.2.0/Material_Gen_v1.2.0.zip",
+      "archive_size": 13497251,
+      "archive_hash": "sha256:51b171d1636db6f6dec119f5f6b3c776bd22e27d379616e89f09883e6bb614df",
+      "website": "https://github.com/graph-development/Material-Gen"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "lens_gen",
+      "name": "Camera Gen",
+      "tagline": "Real camera settings, lens looks, moves and render setup",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Graph Dev",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "network": "Check for new versions of this add-on",
+        "files": "Save your own presets and rendered shots"
+      },
+      "tags": [
+        "Camera",
+        "Render",
+        "3D View"
+      ],
+      "archive_url": "https://github.com/graph-development/Camera-Gen/releases/download/v1.0.0/Camera_Gen_v1.0.0.zip",
+      "archive_size": 5767725,
+      "archive_hash": "sha256:66c2ebc4e19ab6e6905e7ee846714227da4b61aa1131de60f3fbcc4147b968a9",
+      "website": "https://github.com/graph-development/Camera-Gen"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "light_gen",
+      "name": "Light Gen by Graph Dev",
+      "tagline": "Cinematic light setups, projector, light beams and HDRI sun",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Graph Dev",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "network": "Check for new versions of this add-on",
+        "files": "Open your HDRI, photo and video files, save your own setups"
+      },
+      "tags": [
+        "Lighting",
+        "3D View",
+        "Render"
+      ],
+      "archive_url": "https://github.com/graph-development/Light-Gen/releases/download/v1.0.0/Light_Gen_v1.0.0.zip",
+      "archive_size": 182614,
+      "archive_hash": "sha256:5a01e418f8efd8471283510c49355cddff8287d527b255db3e9aa36bc717a65b",
+      "website": "https://github.com/graph-development/Light-Gen"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "smart_tabs",
       "name": "Smart Tabs",
       "tagline": "Project and scene tabs, tab duplication and cross-file copy",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -20,36 +148,15 @@
       ],
       "permissions": {
         "network": "Check for new versions of this add-on",
-        "files": "Store tab sessions, clipboard and unsaved tab buffers",
+        "files": "Store tab sessions, clipboard, unsaved tabs and node previews",
         "clipboard": "Copy a tab's file path"
       },
       "tags": [
         "Pipeline"
       ],
-      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.2.0/Smart_Tabs_v1.2.0.zip",
-      "archive_size": 48750,
-      "archive_hash": "sha256:98354e3e25037de889a4769e127a0b729e64645120d02b319d04192478c7891c"
-    },
-    {
-      "schema_version": "1.0.0",
-      "id": "motion_forge",
-      "name": "Motion Forge",
-      "tagline": "Cloner, loft, linker, tags, takes and After Effects bridge",
-      "version": "1.1.1",
-      "type": "add-on",
-      "maintainer": "Graph Dev",
-      "license": [
-        "SPDX:GPL-2.0-or-later"
-      ],
-      "blender_version_min": "4.2.0",
-      "website": "https://github.com/graph-development/Motion-Forge",
-      "permissions": {
-        "network": "Check for new versions of this add-on",
-        "files": "Save presets, render output and After Effects scripts"
-      },
-      "archive_url": "https://github.com/graph-development/Motion-Forge/releases/download/v1.1.1/Motion_Forge_v1.1.1.zip",
-      "archive_size": 208083,
-      "archive_hash": "sha256:217095555958cc7933b0badcdbc30b19cd17035c2e3c188f34ebba876ed11bb0"
+      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.0/Smart_Tabs_v1.3.0.zip",
+      "archive_size": 73617,
+      "archive_hash": "sha256:82cf0e0227f86ff0def06ba5257a88351308920f96b64641e380f386afc7ca00"
     },
     {
       "schema_version": "1.0.0",

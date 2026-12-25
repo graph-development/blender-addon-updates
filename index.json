@@ -7,7 +7,7 @@
       "id": "motion_forge",
       "name": "Mograph Gen by Graph Dev",
       "tagline": "Clone, animate, loop and send your motion to After Effects",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -24,16 +24,16 @@
         "Modeling",
         "Object"
       ],
-      "archive_url": "https://github.com/graph-development/Mograph-Gen/releases/download/v2.0.0/Mograph_Gen_v2.0.0.zip",
-      "archive_size": 207651,
-      "archive_hash": "sha256:4a3753ca8503714b3911eb941533702884a66a3c5921fadbe14fab271ba26aec"
+      "archive_url": "https://github.com/graph-development/Mograph-Gen/releases/download/v2.0.1/Mograph_Gen_v2.0.1.zip",
+      "archive_size": 220886,
+      "archive_hash": "sha256:70cf2b74f0b414f1890eef16653d036f221cdb986363235f6cb9758ebbbdef75"
     },
     {
       "schema_version": "1.0.0",
       "id": "cadence",
       "name": "Modeling Gen",
       "tagline": "Clean cuts, bevels, splines and details in one panel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -48,9 +48,9 @@
         "Mesh",
         "Object"
       ],
-      "archive_url": "https://github.com/graph-development/Modeling-Gen/releases/download/v1.0.0/Modeling_Gen_v1.0.0.zip",
-      "archive_size": 247790,
-      "archive_hash": "sha256:c0c861b71acf58a711aadb2a11c9c0f173b9b935d7041b2d6d13ffdcfdfad860",
+      "archive_url": "https://github.com/graph-development/Modeling-Gen/releases/download/v1.0.1/Modeling_Gen_v1.0.1.zip",
+      "archive_size": 258904,
+      "archive_hash": "sha256:c3aebab451688733054e17f39b64142437338f029271cdd4baa3292e39aa3318",
       "website": "https://github.com/graph-development/Modeling-Gen"
     },
     {
@@ -58,7 +58,7 @@
       "id": "materials_gen",
       "name": "Material Gen",
       "tagline": "Drag and drop materials, with layers, brand colors and baking",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -73,9 +73,9 @@
         "Material",
         "3D View"
       ],
-      "archive_url": "https://github.com/graph-development/Material-Gen/releases/download/v1.2.0/Material_Gen_v1.2.0.zip",
-      "archive_size": 13497251,
-      "archive_hash": "sha256:51b171d1636db6f6dec119f5f6b3c776bd22e27d379616e89f09883e6bb614df",
+      "archive_url": "https://github.com/graph-development/Material-Gen/releases/download/v1.2.1/Material_Gen_v1.2.1.zip",
+      "archive_size": 13505309,
+      "archive_hash": "sha256:c90272f48ff4b4d8aed9e18bc51efca4c90eafdd5f373898406f293399572ad5",
       "website": "https://github.com/graph-development/Material-Gen"
     },
     {
@@ -83,7 +83,7 @@
       "id": "lens_gen",
       "name": "Camera Gen",
       "tagline": "Real camera settings, lens looks, moves and render setup",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -99,9 +99,9 @@
         "Render",
         "3D View"
       ],
-      "archive_url": "https://github.com/graph-development/Camera-Gen/releases/download/v1.0.0/Camera_Gen_v1.0.0.zip",
-      "archive_size": 5767725,
-      "archive_hash": "sha256:66c2ebc4e19ab6e6905e7ee846714227da4b61aa1131de60f3fbcc4147b968a9",
+      "archive_url": "https://github.com/graph-development/Camera-Gen/releases/download/v1.0.1/Camera_Gen_v1.0.1.zip",
+      "archive_size": 5773312,
+      "archive_hash": "sha256:adb6a503e81a9fe75dfe2c5738d28963803f791b7a79bbb33c936baef1b65442",
       "website": "https://github.com/graph-development/Camera-Gen"
     },
     {
@@ -109,7 +109,7 @@
       "id": "light_gen",
       "name": "Light Gen by Graph Dev",
       "tagline": "Cinematic light setups, projector, light beams and HDRI sun",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -125,9 +125,9 @@
         "3D View",
         "Render"
       ],
-      "archive_url": "https://github.com/graph-development/Light-Gen/releases/download/v1.0.0/Light_Gen_v1.0.0.zip",
-      "archive_size": 182614,
-      "archive_hash": "sha256:5a01e418f8efd8471283510c49355cddff8287d527b255db3e9aa36bc717a65b",
+      "archive_url": "https://github.com/graph-development/Light-Gen/releases/download/v1.0.1/Light_Gen_v1.0.1.zip",
+      "archive_size": 189346,
+      "archive_hash": "sha256:62fa4737f67dede44a5240839c36d563248525856349384ef3c66976341bf1d7",
       "website": "https://github.com/graph-development/Light-Gen"
     },
     {
@@ -135,7 +135,7 @@
       "id": "smart_tabs",
       "name": "Smart Tabs",
       "tagline": "Project and scene tabs, tab duplication and cross-file copy",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -154,9 +154,9 @@
       "tags": [
         "Pipeline"
       ],
-      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.0/Smart_Tabs_v1.3.0.zip",
-      "archive_size": 73617,
-      "archive_hash": "sha256:82cf0e0227f86ff0def06ba5257a88351308920f96b64641e380f386afc7ca00"
+      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.1/Smart_Tabs_v1.3.1.zip",
+      "archive_size": 85705,
+      "archive_hash": "sha256:d1af98fb1961d9246dc9f86e9b5497bd173d8523c46ab430a79e64db0f9d1cd2"
     },
     {
       "schema_version": "1.0.0",

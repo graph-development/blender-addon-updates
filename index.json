@@ -7,7 +7,7 @@
       "id": "motion_forge",
       "name": "Mograph Gen by Graph Dev",
       "tagline": "Clone, animate, loop and send your motion to After Effects",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -24,16 +24,16 @@
         "Modeling",
         "Object"
       ],
-      "archive_url": "https://github.com/graph-development/Mograph-Gen/releases/download/v2.0.1/Mograph_Gen_v2.0.1.zip",
-      "archive_size": 220886,
-      "archive_hash": "sha256:70cf2b74f0b414f1890eef16653d036f221cdb986363235f6cb9758ebbbdef75"
+      "archive_url": "https://github.com/graph-development/Mograph-Gen/releases/download/v2.0.2/Mograph_Gen_v2.0.2.zip",
+      "archive_size": 220965,
+      "archive_hash": "sha256:ce1f69fe254b63b1f475fb1cdb5c7c1f1541be85869c46b18ef93d7b8f643a85"
     },
     {
       "schema_version": "1.0.0",
       "id": "cadence",
       "name": "Modeling Gen",
       "tagline": "Clean cuts, bevels, splines and details in one panel",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -48,9 +48,9 @@
         "Mesh",
         "Object"
       ],
-      "archive_url": "https://github.com/graph-development/Modeling-Gen/releases/download/v1.0.1/Modeling_Gen_v1.0.1.zip",
-      "archive_size": 258904,
-      "archive_hash": "sha256:c3aebab451688733054e17f39b64142437338f029271cdd4baa3292e39aa3318",
+      "archive_url": "https://github.com/graph-development/Modeling-Gen/releases/download/v1.0.2/Modeling_Gen_v1.0.2.zip",
+      "archive_size": 258991,
+      "archive_hash": "sha256:c1deb0a9b32cd6021c66cdcdc77b7b5e5bb0257a9ffebc4e02179467c4aee245",
       "website": "https://github.com/graph-development/Modeling-Gen"
     },
     {
@@ -58,7 +58,7 @@
       "id": "materials_gen",
       "name": "Material Gen",
       "tagline": "Drag and drop materials, with layers, brand colors and baking",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -73,9 +73,9 @@
         "Material",
         "3D View"
       ],
-      "archive_url": "https://github.com/graph-development/Material-Gen/releases/download/v1.2.1/Material_Gen_v1.2.1.zip",
-      "archive_size": 13505309,
-      "archive_hash": "sha256:c90272f48ff4b4d8aed9e18bc51efca4c90eafdd5f373898406f293399572ad5",
+      "archive_url": "https://github.com/graph-development/Material-Gen/releases/download/v1.2.2/Material_Gen_v1.2.2.zip",
+      "archive_size": 13505389,
+      "archive_hash": "sha256:85d613e1e95b4a9284bf779063bc1bb4339353a2c0b89e426fc4d8663074f480",
       "website": "https://github.com/graph-development/Material-Gen"
     },
     {
@@ -83,7 +83,7 @@
       "id": "lens_gen",
       "name": "Camera Gen",
       "tagline": "Real camera settings, lens looks, moves and render setup",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -99,9 +99,9 @@
         "Render",
         "3D View"
       ],
-      "archive_url": "https://github.com/graph-development/Camera-Gen/releases/download/v1.0.1/Camera_Gen_v1.0.1.zip",
-      "archive_size": 5773312,
-      "archive_hash": "sha256:adb6a503e81a9fe75dfe2c5738d28963803f791b7a79bbb33c936baef1b65442",
+      "archive_url": "https://github.com/graph-development/Camera-Gen/releases/download/v1.0.2/Camera_Gen_v1.0.2.zip",
+      "archive_size": 5773387,
+      "archive_hash": "sha256:7bbf058cd217291cda041a016cdc83e96923d30756f4f746496c825b4ce04469",
       "website": "https://github.com/graph-development/Camera-Gen"
     },
     {
@@ -109,7 +109,7 @@
       "id": "light_gen",
       "name": "Light Gen by Graph Dev",
       "tagline": "Cinematic light setups, projector, light beams and HDRI sun",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -125,9 +125,9 @@
         "3D View",
         "Render"
       ],
-      "archive_url": "https://github.com/graph-development/Light-Gen/releases/download/v1.0.1/Light_Gen_v1.0.1.zip",
-      "archive_size": 189346,
-      "archive_hash": "sha256:62fa4737f67dede44a5240839c36d563248525856349384ef3c66976341bf1d7",
+      "archive_url": "https://github.com/graph-development/Light-Gen/releases/download/v1.0.2/Light_Gen_v1.0.2.zip",
+      "archive_size": 342958,
+      "archive_hash": "sha256:346c1cd99a49d576f93cc4cb11f179cbf22ce07dbef5610eff505289fc547fd0",
       "website": "https://github.com/graph-development/Light-Gen"
     },
     {
@@ -135,7 +135,7 @@
       "id": "smart_tabs",
       "name": "Smart Tabs",
       "tagline": "Project and scene tabs, tab duplication and cross-file copy",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -154,16 +154,16 @@
       "tags": [
         "Pipeline"
       ],
-      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.1/Smart_Tabs_v1.3.1.zip",
-      "archive_size": 85705,
-      "archive_hash": "sha256:d1af98fb1961d9246dc9f86e9b5497bd173d8523c46ab430a79e64db0f9d1cd2"
+      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.2/Smart_Tabs_v1.3.2.zip",
+      "archive_size": 85776,
+      "archive_hash": "sha256:3e05ba2d2f741528b17a87d7579dda6dc9e8e74c93a654c769ab993948759b77"
     },
     {
       "schema_version": "1.0.0",
       "id": "light_data_extractor_blender",
       "name": "Light Data Extractor for Blender",
       "tagline": "Lights that take their color and brightness from your footage",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -174,9 +174,9 @@
         "network": "Check for new versions of this add-on",
         "files": "Read footage and save a color cache next to your blend file"
       },
-      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.2/Light-Data-Extractor-for-Blender-1.0.2.zip",
-      "archive_size": 28580,
-      "archive_hash": "sha256:da8039c4c4bef814159e237a282a84657a2bb4cc4eaf4f2f1479f08338508928",
+      "archive_url": "https://github.com/graph-development/Light-Data-Extractor/releases/download/v1.0.3/Light-Data-Extractor-for-Blender-1.0.3.zip",
+      "archive_size": 28640,
+      "archive_hash": "sha256:b55ed4d3562850cc9c6557e87b3d42a99ce2c22522af653b75db6db3191284f7",
       "website": "https://github.com/graph-development/Light-Data-Extractor"
     }
   ]

@@ -135,7 +135,7 @@
       "id": "smart_tabs",
       "name": "Smart Tabs",
       "tagline": "Project and scene tabs, tab duplication and cross-file copy",
-      "version": "1.3.3",
+      "version": "1.4.0",
       "type": "add-on",
       "maintainer": "Graph Dev",
       "license": [
@@ -154,9 +154,9 @@
       "tags": [
         "Pipeline"
       ],
-      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.3.3/Smart_Tabs_v1.3.3.zip",
-      "archive_size": 99724,
-      "archive_hash": "sha256:cc6c0982be9bdf6ecf234b643bf0df97d5a9215139dacca05694eaea6e83187c"
+      "archive_url": "https://github.com/graph-development/Smart-Tabs/releases/download/v1.4.0/Smart_Tabs_v1.4.0.zip",
+      "archive_size": 104628,
+      "archive_hash": "sha256:ee92751b1756f3bc88b9981c005a21fefe5325d48e68677d72ccf672612388fe"
     },
     {
       "schema_version": "1.0.0",
